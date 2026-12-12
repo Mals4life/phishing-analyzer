@@ -1,0 +1,22 @@
+Return-Path: <newsletter@example.com>
+Received: from mail.example.com (mail.example.com [203.0.113.20])
+	by mx.victim-company.example with ESMTPS id 1a2b3c;
+	Thu, 10 Dec 2026 18:02:11 +0100
+Authentication-Results: mx.victim-company.example;
+	spf=pass smtp.mailfrom=example.com;
+	dkim=pass header.d=example.com;
+	dmarc=pass header.from=example.com
+From: Example Team <newsletter@example.com>
+To: alex.doe@victim-company.example
+Subject: Your monthly product update
+Date: Thu, 10 Dec 2026 18:02:00 +0100
+Message-ID: <update-2026-12@example.com>
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Hi Alex,</p>
+<p>Here is what we shipped this month. Read the full notes on
+<a href="https://www.example.com/blog/december">https://www.example.com/blog/december</a>.</p>
+<p>The Example Team</p>
+</body></html>
