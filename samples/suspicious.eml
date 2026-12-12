@@ -1,0 +1,57 @@
+Return-Path: <bounce-7731@bulkmailer.example>
+Received: from mx.victim-company.example (mx.victim-company.example [192.0.2.10])
+	by mail.victim-company.example with ESMTP id 4f1a2b;
+	Fri, 11 Dec 2026 09:14:07 +0100
+Received: from smtp-out.bulkmailer.example (unknown [198.51.100.77])
+	by mx.victim-company.example with ESMTP id 9c8d7e;
+	Fri, 11 Dec 2026 09:14:05 +0100
+Authentication-Results: mx.victim-company.example;
+	spf=fail smtp.mailfrom=bulkmailer.example;
+	dkim=none;
+	dmarc=fail header.from=northwind-bank.example
+From: "security@northwind-bank.example" <alerts@northwlnd-bank.example>
+Reply-To: <recovery.team@freemail.example>
+To: Alex Doe <alex.doe@victim-company.example>
+Subject: URGENT: Unusual activity - your account will be suspended
+Date: Fri, 11 Dec 2026 09:13:58 +0100
+Message-ID: <20261211091358.7731@bulkmailer.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY-OUTER"
+
+--BOUNDARY-OUTER
+Content-Type: multipart/alternative; boundary="BOUNDARY-ALT"
+
+--BOUNDARY-ALT
+Content-Type: text/plain; charset="utf-8"
+
+Dear customer,
+
+We detected unusual activity on your account. To avoid it being
+suspended, verify your password immediately:
+
+https://www.northwind-bank.example/secure-login
+
+Northwind Bank Security Team
+
+--BOUNDARY-ALT
+Content-Type: text/html; charset="utf-8"
+
+<html><body>
+<p>Dear customer,</p>
+<p>We detected <b>unusual activity</b> on your account. To avoid it being
+suspended, verify your password immediately:</p>
+<p><a href="http://198.51.100.77/northwind/login.php">https://www.northwind-bank.example/secure-login</a></p>
+<p>Or use this short link: <a href="https://bit.ly/3xAmpLe">Verify now</a></p>
+<p>Northwind Bank Security Team</p>
+</body></html>
+
+--BOUNDARY-ALT--
+
+--BOUNDARY-OUTER
+Content-Type: application/octet-stream; name="Statement_Dec2026.pdf.exe"
+Content-Disposition: attachment; filename="Statement_Dec2026.pdf.exe"
+Content-Transfer-Encoding: base64
+
+VGhpcyBpcyBhIGhhcm1sZXNzIHRlc3QgZmlsZSBmb3IgcGhpc2hpbmctYW5hbHl6ZXIuCg==
+
+--BOUNDARY-OUTER--
